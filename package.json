@@ -1,0 +1,18 @@
+{
+  "name": "jisedai-game-template",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "devDependencies": {
+    "basic-ftp": "^5.3.1",
+    "dotenv": "^17.4.2",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.10"
+  }
+}
